@@ -1,0 +1,16 @@
+{
+  "cas": [
+    {
+      "texte": "abc",
+      "braille": "⠁⠃⠉"
+    },
+    {
+      "texte": "Zaynab",
+      "braille": "⠨⠵⠁⠽⠝⠁⠃"
+    },
+    {
+      "texte": "123",
+      "braille": "⠠⠡⠣⠩"
+    }
+  ]
+}
